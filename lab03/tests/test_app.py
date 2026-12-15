@@ -64,3 +64,7 @@ def test_create_task_with_empty_title(client):
 
     assert response.status_code == 400
     assert response.json == {"error": "title is required"}
+
+
+def test_demo_fail():
+    assert 1 == 2
